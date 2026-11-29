@@ -15,7 +15,7 @@
 window.SITE = {
   "cardStyle": "banner",
   "name": "Jacob Meyer Cohen",
-  "photo": "images/jacob.jpg",
+  "photo": "images/jacob-sm.jpg",
   "blurb": "Hi! I'm on leave from Stanford University, working to address civilization-scale risk from AI.<br>In the past, I was an election columnist for Manifold and a puzzle author for <em>The New York Times</em>.",
   "links": [
     {
@@ -102,7 +102,7 @@ window.SITE = {
       "items": [
         {
           "title": "Manifold Markets",
-          "role": "Election Columnist and More",
+          "role": "Election Columnist and more",
           "dates": "2024",
           "text": "I covered the 2024 election for 20,000+ readers. I was also a site moderator, top-50 trader and market creator, and <a href=\"https://open.spotify.com/show/72FTi8OdEDoo7Xo0wHuXM5\" target=\"_blank\" rel=\"noopener\">podcast cohost</a>.",
           "href": "https://manifold.markets",
@@ -141,6 +141,20 @@ window.SITE = {
           "fit": "cover"
         },
         {
+          "title": "Proof School",
+          "role": "Assistant CS Teacher",
+          "dates": "2023–2024",
+          "text": "I co-taught a yearlong sixth-grade Python class. After graduating, I stayed on as a paid Faculty Consultant.",
+          "href": "https://www.proofschool.org",
+          "image": "images/cards/proof-school.jpg",
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "title": "Math camp counseling",
+      "items": [
+        {
           "title": "Camp Lemma",
           "role": "Head Counselor",
           "dates": "2022–2025",
@@ -150,12 +164,12 @@ window.SITE = {
           "fit": "cover"
         },
         {
-          "title": "Proof School CS Department",
-          "role": "Assistant Teacher",
-          "dates": "2023–2024",
-          "text": "I co-taught a yearlong sixth-grade Python class. After graduating, I stayed on as a paid Faculty Consultant.",
-          "href": "https://www.proofschool.org",
-          "image": "images/cards/proof-school.jpg",
+          "title": "Epsilon Camp",
+          "role": "Counselor",
+          "dates": "2025",
+          "text": "I was responsible for entertaining eleven 8-9-year-olds and stopping them from attacking each other.",
+          "href": "https://www.epsiloncamp.org",
+          "image": "images/cards/epsilon.jpg",
           "fit": "cover"
         }
       ]
